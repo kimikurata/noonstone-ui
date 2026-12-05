@@ -1,0 +1,25 @@
+{
+  "button": {
+    "padding-x": { "$value": "{space.4}" },
+    "padding-y": { "$value": "{space.2}" },
+    "radius": { "$value": "{radius.sm}" },
+    "font-size": { "$value": "{typography.label.font-size}" },
+    "font-weight": { "$value": "{typography.label.font-weight}" },
+    "line-height": { "$value": "{typography.label.line-height}" },
+    "primary": {
+      "bg": { "$value": "{color.action.primary}" },
+      "bg-hover": { "$value": "{color.action.primary-hover}" },
+      "text": { "$value": "{color.text.on-action}" }
+    },
+    "secondary": {
+      "bg": { "$value": "{color.neutral.0}" },
+      "bg-hover": { "$value": "{color.neutral.100}" },
+      "text": { "$value": "{color.text.primary}" },
+      "border": { "$value": "{color.border.default}" }
+    },
+    "ghost": {
+      "bg-hover": { "$value": "{color.action.subtle-hover}" },
+      "text": { "$value": "{color.action.primary}" }
+    }
+  }
+}

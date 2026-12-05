@@ -1,0 +1,35 @@
+{
+  "color": {
+    "text": {
+      "primary": { "$value": "{color.neutral.900}" },
+      "secondary": { "$value": "{color.neutral.600}" },
+      "on-action": { "$value": "{color.neutral.0}" }
+    },
+    "action": {
+      "primary": { "$value": "{color.indigo.500}" },
+      "primary-hover": { "$value": "{color.indigo.700}" },
+      "subtle-hover": { "$value": "{color.indigo.100}" }
+    },
+    "border": {
+      "default": { "$value": "{color.neutral.300}" }
+    },
+    "focus-ring": { "$value": "{color.indigo.500}" }
+  },
+  "typography": {
+    "heading": {
+      "font-size": { "$value": "{font.size.700}" },
+      "font-weight": { "$value": "{font.weight.semibold}" },
+      "line-height": { "$value": "{font.line-height.tight}" }
+    },
+    "body": {
+      "font-size": { "$value": "{font.size.400}" },
+      "font-weight": { "$value": "{font.weight.regular}" },
+      "line-height": { "$value": "{font.line-height.normal}" }
+    },
+    "label": {
+      "font-size": { "$value": "{font.size.300}" },
+      "font-weight": { "$value": "{font.weight.medium}" },
+      "line-height": { "$value": "{font.line-height.none}" }
+    }
+  }
+}

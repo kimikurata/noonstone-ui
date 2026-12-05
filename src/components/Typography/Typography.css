@@ -1,0 +1,17 @@
+.noon-typography {
+  margin: 0;
+  font-family: var(--noon-font-family-sans);
+  color: var(--noon-color-text-primary);
+}
+
+.noon-typography--heading {
+  font-size: var(--noon-typography-heading-font-size);
+  font-weight: var(--noon-typography-heading-font-weight);
+  line-height: var(--noon-typography-heading-line-height);
+}
+
+.noon-typography--body {
+  font-size: var(--noon-typography-body-font-size);
+  font-weight: var(--noon-typography-body-font-weight);
+  line-height: var(--noon-typography-body-line-height);
+}

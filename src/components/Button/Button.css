@@ -1,0 +1,53 @@
+.noon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--noon-space-2);
+  padding: var(--noon-button-padding-y) var(--noon-button-padding-x);
+  border: 1px solid transparent;
+  border-radius: var(--noon-button-radius);
+  font-family: var(--noon-font-family-sans);
+  font-size: var(--noon-button-font-size);
+  font-weight: var(--noon-button-font-weight);
+  line-height: var(--noon-button-line-height);
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.noon-button:focus-visible {
+  outline: 2px solid var(--noon-color-focus-ring);
+  outline-offset: 2px;
+}
+
+.noon-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Primary */
+.noon-button--primary {
+  background: var(--noon-button-primary-bg);
+  color: var(--noon-button-primary-text);
+}
+.noon-button--primary:hover:not(:disabled) {
+  background: var(--noon-button-primary-bg-hover);
+}
+
+/* Secondary */
+.noon-button--secondary {
+  background: var(--noon-button-secondary-bg);
+  color: var(--noon-button-secondary-text);
+  border-color: var(--noon-button-secondary-border);
+}
+.noon-button--secondary:hover:not(:disabled) {
+  background: var(--noon-button-secondary-bg-hover);
+}
+
+/* Ghost */
+.noon-button--ghost {
+  background: transparent;
+  color: var(--noon-button-ghost-text);
+}
+.noon-button--ghost:hover:not(:disabled) {
+  background: var(--noon-button-ghost-bg-hover);
+}
