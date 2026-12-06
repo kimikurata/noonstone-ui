@@ -8,7 +8,8 @@
       "subtle": { "$type": "color", "$value": "{color.iron.600}" },
       "default": { "$type": "color", "$value": "{color.iron.900}" },
       "inverse": { "$type": "color", "$value": "{color.iron.0}" },
-      "success": { "$type": "color", "$value": "{color.succulent.600}" }
+      "success": { "$type": "color", "$value": "{color.succulent.600}" },
+      "danger": { "$type": "color", "$value": "{color.magma.800}" }
     },
     "textButton": {
       "emphasis": { "$type": "color", "$value": "{color.indigo.500}" },

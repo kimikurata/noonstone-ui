@@ -2,6 +2,13 @@
 @layer noon.tokens {
   :root,
   [data-theme] {
+    --noon-color-magma-0: #fadada;
+    --noon-color-magma-100: #f5baba;
+    --noon-color-magma-300: #f08080;
+    --noon-color-magma-500: #e05a5a;
+    --noon-color-magma-600: #d64545;
+    --noon-color-magma-800: #a32c2c;
+    --noon-color-magma-900: #7a1f1f;
     --noon-color-succulent-0: #ffffff;
     --noon-color-succulent-100: #e6f9f0;
     --noon-color-succulent-300: #b3f0d9;
@@ -47,9 +54,10 @@
     --noon-semanticColor-bg-default: light-dark(var(--noon-color-iron-0), var(--noon-color-iron-950));
     --noon-semanticColor-text-emphasis: light-dark(var(--noon-color-indigo-700), var(--noon-color-indigo-300));
     --noon-semanticColor-text-subtle: light-dark(var(--noon-color-iron-600), var(--noon-color-iron-300));
-    --noon-semanticColor-text-default: light-dark(var(--noon-color-iron-900), var(--noon-color-iron-100));
+    --noon-semanticColor-text-default: light-dark(var(--noon-color-iron-900), var(--noon-color-iron-300));
     --noon-semanticColor-text-inverse: light-dark(var(--noon-color-iron-0), var(--noon-color-iron-900));
-    --noon-semanticColor-text-success: light-dark(var(--noon-color-succulent-600), var(--noon-color-succulent-300));
+    --noon-semanticColor-text-success: var(--noon-color-succulent-600);
+    --noon-semanticColor-text-danger: light-dark(var(--noon-color-magma-800), var(--noon-color-magma-600));
     --noon-semanticColor-textButton-emphasis: light-dark(var(--noon-color-indigo-500), var(--noon-color-indigo-300));
     --noon-semanticColor-textButton-inverse: var(--noon-color-iron-0);
     --noon-semanticColor-interactiveBg-emphasis: var(--noon-color-indigo-500);

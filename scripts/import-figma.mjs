@@ -31,6 +31,22 @@ function clean(node, path = []) {
   return out;
 }
 
+// Keep the order of the file you already have, so only real changes show up in Git.
+// (Figma lists ungrouped variables like focusRing first.) New tokens go at the end.
+function sameOrderAs(existing, incoming) {
+  const out = {};
+  for (const key of Object.keys(existing ?? {})) {
+    if (key in incoming) out[key] = incoming[key];
+  }
+  for (const key of Object.keys(incoming)) {
+    if (!(key in out)) out[key] = incoming[key];
+  }
+  for (const [key, value] of Object.entries(out)) {
+    if (!("$value" in value)) out[key] = sameOrderAs(existing?.[key], value);
+  }
+  return out;
+}
+
 // Same layout as the hand-written files: one token per line.
 function format(node, indent = "") {
   const inner = indent + "  ";
@@ -43,7 +59,8 @@ function format(node, indent = "") {
 }
 
 for (const [from, to] of Object.entries(FILES)) {
-  const tokens = clean(JSON.parse(readFileSync(from, "utf8")));
+  const existing = JSON.parse(readFileSync(to, "utf8"));
+  const tokens = sameOrderAs(existing, clean(JSON.parse(readFileSync(from, "utf8"))));
   writeFileSync(to, format(tokens) + "\n");
   console.log(`✓ ${from} -> ${to}`);
 }

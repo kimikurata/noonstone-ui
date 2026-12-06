@@ -6,9 +6,10 @@
     "text": {
       "emphasis": { "$type": "color", "$value": "{color.indigo.300}" },
       "subtle": { "$type": "color", "$value": "{color.iron.300}" },
-      "default": { "$type": "color", "$value": "{color.iron.100}" },
+      "default": { "$type": "color", "$value": "{color.iron.300}" },
       "inverse": { "$type": "color", "$value": "{color.iron.900}" },
-      "success": { "$type": "color", "$value": "{color.succulent.300}" }
+      "success": { "$type": "color", "$value": "{color.succulent.600}" },
+      "danger": { "$type": "color", "$value": "{color.magma.600}" }
     },
     "textButton": {
       "emphasis": { "$type": "color", "$value": "{color.indigo.300}" },
