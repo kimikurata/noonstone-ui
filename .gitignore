@@ -7,3 +7,4 @@ dist/
 .env.*
 figma/
 figma-export/
+.claude/settings.local.json
