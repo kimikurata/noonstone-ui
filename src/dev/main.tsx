@@ -6,18 +6,31 @@ import { Button, Typography } from "../index";
 
 function Playground() {
   return (
-    <main style={{ padding: 40, display: "grid", gap: 24, maxWidth: 560 }}>
-      <Typography variant="heading" as="h1">
+    <main
+      style={{
+        padding: 40,
+        display: "grid",
+        gap: "var(--noon-semanticGap-spacious)",
+        maxWidth: 560,
+      }}
+    >
+      <Typography variant="heading1" as="h1" color="emphasis">
         Noonstone UI playground
       </Typography>
+
       <Typography>
         Body text. Change a value in tokens/*.json, restart dev, and watch this
         page update.
       </Typography>
-      <div style={{ display: "flex", gap: 12 }}>
-        <Button variant="primary">Primary</Button>
-        <Button variant="secondary">Secondary</Button>
-        <Button variant="ghost">Ghost</Button>
+      <Typography variant="body" as="p" color="subtle">
+        Body text subtle. Change a value in tokens/*.json, restart dev, and
+        watch this page update.
+      </Typography>
+
+      <div style={{ display: "flex", gap: "var(--noon-semanticGap-default)" }}>
+        <Button variant="emphasis">Emphasis</Button>
+        <Button variant="subtle">Subtle</Button>
+        <Button variant="neutral">Neutral</Button>
         <Button disabled>Disabled</Button>
       </div>
     </main>
