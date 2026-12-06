@@ -1,0 +1,28 @@
+{
+  "semanticColor": {
+    "bg": {
+      "default": { "$type": "color", "$value": "{color.iron.0}" }
+    },
+    "text": {
+      "emphasis": { "$type": "color", "$value": "{color.indigo.700}" },
+      "subtle": { "$type": "color", "$value": "{color.iron.600}" },
+      "default": { "$type": "color", "$value": "{color.iron.900}" },
+      "inverse": { "$type": "color", "$value": "{color.iron.0}" },
+      "success": { "$type": "color", "$value": "{color.succulent.600}" }
+    },
+    "textButton": {
+      "emphasis": { "$type": "color", "$value": "{color.indigo.500}" },
+      "inverse": { "$type": "color", "$value": "{color.iron.0}" }
+    },
+    "interactiveBg": {
+      "emphasis": { "$type": "color", "$value": "{color.indigo.500}" },
+      "emphasisHover": { "$type": "color", "$value": "{color.indigo.700}" },
+      "subtle": { "$type": "color", "$value": "{color.indigo.200}" },
+      "subtleHover": { "$type": "color", "$value": "{color.indigo.100}" }
+    },
+    "interactiveBorderButton": {
+      "default": { "$type": "color", "$value": "{color.indigo.500}" }
+    },
+    "focusRing": { "$type": "color", "$value": "{color.indigo.500}" }
+  }
+}
