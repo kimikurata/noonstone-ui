@@ -48,7 +48,9 @@ Neither side can tell a rename from a delete plus an add, so this skill detects 
   so every change this skill makes shows up as its own reviewable diff.
 - Confirm the Figma MCP tools are available. If they aren't, stop and tell the user to connect Figma:
   type `/mcp`, select **figma**, choose **Authenticate** (Lesson 3b, Step 8).
-- Get the Figma file link. If the user didn't give one, ask for it ("In Figma: Share → Copy link").
+- Use the "Noonstone UI tokens" Figma file:
+  https://www.figma.com/design/nP8RMWIUu7qUpSARJWAtan/Noonstone-UI-tokens (file key `nP8RMWIUu7qUpSARJWAtan`).
+  Only if the user gives a different link, use that one instead.
 - Before any `use_figma` call, load the Figma `figma-use` skill and start a Figma session for the file,
   as the Figma MCP server's instructions require.
 
@@ -175,6 +177,8 @@ Don't commit. Suggest a commit message, and let the user review and commit in Gi
 - Never delete a collection or a mode.
 - Always link with aliases where the other side has a reference. Never put a hex where an alias belongs.
 - Figma → code follows the same rules as `scripts/import-figma.mjs`: references, not hex; same order and layout.
+- In the Theme collection, report any color whose Light and Dark values are the same, so a designer can
+  check whether Dark was forgotten.
 - Never commit. The user reviews the diff and commits.
 - Mention that Figma changes can be undone with **File → Show version history**, and code changes with
   **Discard changes** in GitHub Desktop.
