@@ -1,4 +1,10 @@
-/* One stylesheet for the whole library. Tokens first, then each component. */
+/* One stylesheet for the whole library.
+   1. Declare the layer order first: tokens, then components.
+      Everything Noonstone UI puts in a layer loses to the app's own, unlayered CSS. */
+@layer noon.tokens, noon.components;
+
+/* 2. Then the files. Each one wraps its rules in its layer. */
 @import "./tokens/tokens.css";
+@import "./theme.css";
 @import "./components/Typography/Typography.css";
 @import "./components/Button/Button.css";

@@ -1,17 +1,30 @@
 {
   "color": {
+    "succulent": {
+      "0": { "$type": "color", "$value": "#ffffff" },
+      "100": { "$type": "color", "$value": "#e6f9f0" },
+      "300": { "$type": "color", "$value": "#b3f0d9" },
+      "600": { "$type": "color", "$value": "#33c28d" },
+      "800": { "$type": "color", "$value": "#1a7a4e" },
+      "900": { "$type": "color", "$value": "#0d4d2e" }
+    },
     "iron": {
       "0": { "$type": "color", "$value": "#ffffff" },
       "100": { "$type": "color", "$value": "#f2f3f5" },
       "300": { "$type": "color", "$value": "#c9ccd3" },
       "600": { "$type": "color", "$value": "#5b606b" },
-      "900": { "$type": "color", "$value": "#16181d" }
+      "800": { "$type": "color", "$value": "#262930" },
+      "900": { "$type": "color", "$value": "#16181d" },
+      "950": { "$type": "color", "$value": "#0e0f12" }
     },
     "indigo": {
       "100": { "$type": "color", "$value": "#e6e8ff" },
       "200": { "$type": "color", "$value": "#c9d1ff" },
+      "300": { "$type": "color", "$value": "#9aa1ff" },
       "500": { "$type": "color", "$value": "#4a56ff" },
-      "700": { "$type": "color", "$value": "#3640d6" }
+      "700": { "$type": "color", "$value": "#3640d6" },
+      "800": { "$type": "color", "$value": "#2a3196" },
+      "900": { "$type": "color", "$value": "#1f2470" }
     }
   },
   "space": {
@@ -20,11 +33,13 @@
     "sm": { "$type": "dimension", "$value": "8px" },
     "md": { "$type": "dimension", "$value": "16px" },
     "lg": { "$type": "dimension", "$value": "24px" },
-    "xl": { "$type": "dimension", "$value": "32px" }
+    "xl": { "$type": "dimension", "$value": "32px" },
+    "xxl": { "$type": "dimension", "$value": "40px" }
   },
   "radius": {
-    "sm": { "$type": "dimension", "$value": "6px" },
-    "md": { "$type": "dimension", "$value": "10px" },
+    "xs": { "$type": "dimension", "$value": "4px" },
+    "sm": { "$type": "dimension", "$value": "8px" },
+    "md": { "$type": "dimension", "$value": "16px" },
     "rounded": { "$type": "dimension", "$value": "100px" }
   },
   "font": {

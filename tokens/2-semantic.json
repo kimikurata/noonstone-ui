@@ -1,43 +1,84 @@
 {
   "semanticColor": {
+    "bg": {
+      "default": {
+        "$value": "{color.iron.0}",
+        "$extensions": { "noon": { "dark": "{color.iron.950}" } }
+      }
+    },
     "text": {
-      "emphasis": { "$value": "{color.indigo.700}" },
-      "subtle": { "$value": "{color.iron.600}" },
-      "default": { "$value": "{color.iron.900}" },
-      "inverse": { "$value": "{color.iron.0}" }
+      "emphasis": {
+        "$value": "{color.indigo.700}",
+        "$extensions": { "noon": { "dark": "{color.indigo.300}" } }
+      },
+      "subtle": {
+        "$value": "{color.iron.600}",
+        "$extensions": { "noon": { "dark": "{color.iron.300}" } }
+      },
+      "default": {
+        "$value": "{color.iron.900}",
+        "$extensions": { "noon": { "dark": "{color.iron.100}" } }
+      },
+      "inverse": {
+        "$value": "{color.iron.0}",
+        "$extensions": { "noon": { "dark": "{color.iron.900}" } }
+      },
+      "success": {
+        "$value": "{color.succulent.600}",
+        "$extensions": { "noon": { "dark": "{color.succulent.300}" } }
+      }
     },
     "textButton": {
-      "emphasis": { "$value": "{color.indigo.500}" },
+      "emphasis": {
+        "$value": "{color.indigo.500}",
+        "$extensions": { "noon": { "dark": "{color.indigo.300}" } }
+      },
       "inverse": { "$value": "{color.iron.0}" }
     },
     "interactiveBg": {
       "emphasis": { "$value": "{color.indigo.500}" },
       "emphasisHover": { "$value": "{color.indigo.700}" },
-      "subtle": { "$value": "{color.indigo.200}" },
-      "subtleHover": { "$value": "{color.indigo.100}" }
+      "subtle": {
+        "$value": "{color.indigo.200}",
+        "$extensions": { "noon": { "dark": "{color.indigo.900}" } }
+      },
+      "subtleHover": {
+        "$value": "{color.indigo.100}",
+        "$extensions": { "noon": { "dark": "{color.indigo.800}" } }
+      }
     },
     "interactiveBorderButton": {
-      "default": { "$value": "{color.indigo.500}" }
+      "default": {
+        "$value": "{color.indigo.500}",
+        "$extensions": { "noon": { "dark": "{color.indigo.300}" } }
+      }
     },
-    "focusRing": { "$value": "{color.indigo.500}" }
+    "focusRing": {
+      "$value": "{color.indigo.500}",
+      "$extensions": { "noon": { "dark": "{color.indigo.300}" } }
+    }
   },
   "semanticTypography": {
     "heading1": {
+      "fontFamily": { "$value": "{font.family.sans}" },
       "fontSize": { "$value": "{font.size.700}" },
       "fontWeight": { "$value": "{font.weight.regular}" },
       "lineHeight": { "$value": "{font.lineHeight.tight}" }
     },
     "heading1Bold": {
+      "fontFamily": { "$value": "{font.family.sans}" },
       "fontSize": { "$value": "{font.size.700}" },
       "fontWeight": { "$value": "{font.weight.bold}" },
       "lineHeight": { "$value": "{font.lineHeight.tight}" }
     },
     "body": {
+      "fontFamily": { "$value": "{font.family.sans}" },
       "fontSize": { "$value": "{font.size.300}" },
       "fontWeight": { "$value": "{font.weight.regular}" },
       "lineHeight": { "$value": "{font.lineHeight.normal}" }
     },
     "label": {
+      "fontFamily": { "$value": "{font.family.sans}" },
       "fontSize": { "$value": "{font.size.300}" },
       "fontWeight": { "$value": "{font.weight.medium}" },
       "lineHeight": { "$value": "{font.lineHeight.none}" }
@@ -49,6 +90,9 @@
       "dense": { "$value": "{space.xs}" },
       "default": { "$value": "{space.sm}" },
       "spacious": { "$value": "{space.md}" }
+    },
+    "pagePadding": {
+      "default": { "$value": "{space.xxl}" }
     }
   },
   "semanticGap": {

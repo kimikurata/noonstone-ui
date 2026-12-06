@@ -2,7 +2,9 @@
   "button": {
     "paddingX": { "$value": "{semanticSpace.container.spacious}" },
     "paddingY": { "$value": "{semanticSpace.container.default}" },
-    "radius": { "$value": "{radius.rounded}" },
+    "gap": { "$value": "{semanticGap.default}" },
+    "radius": { "$value": "{radius.sm}" },
+    "fontFamily": { "$value": "{semanticTypography.label.fontFamily}" },
     "fontSize": { "$value": "{semanticTypography.label.fontSize}" },
     "fontWeight": { "$value": "{semanticTypography.label.fontWeight}" },
     "lineHeight": { "$value": "{semanticTypography.label.lineHeight}" },
@@ -12,7 +14,7 @@
       "text": { "$value": "{semanticColor.textButton.inverse}" }
     },
     "subtle": {
-      "bg": { "$value": "{semanticColor.interactiveBg.subtle}" },
+      "bg": { "$value": "transparent" },
       "bgHover": { "$value": "{semanticColor.interactiveBg.subtleHover}" },
       "text": { "$value": "{semanticColor.textButton.emphasis}" },
       "border": { "$value": "{semanticColor.interactiveBorderButton.default}" }

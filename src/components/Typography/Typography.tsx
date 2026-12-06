@@ -1,7 +1,12 @@
 import type { ElementType, HTMLAttributes, ReactNode } from "react";
 
-export type TypographyVariant = "heading1" | "heading1Bold" | "body";
-export type TypographyColor = "subtle" | "default" | "emphasis" | "inverse";
+export type TypographyVariant = "heading1" | "heading1Bold" | "body" | "label";
+export type TypographyColor =
+  | "subtle"
+  | "default"
+  | "emphasis"
+  | "inverse"
+  | "success";
 
 export interface TypographyProps extends HTMLAttributes<HTMLElement> {
   /** Visual style. Defaults to "body". */
@@ -19,6 +24,7 @@ const defaultTag: Record<TypographyVariant, ElementType> = {
   heading1: "h1",
   heading1Bold: "h2",
   body: "p",
+  label: "span",
 };
 
 export function Typography({

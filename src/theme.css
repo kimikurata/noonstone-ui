@@ -1,0 +1,15 @@
+/* Which color scheme the light-dark() tokens use. */
+@layer noon.tokens {
+  /* By default, follow the person's system setting. */
+  :root {
+    color-scheme: light dark;
+  }
+
+  /* An app can force a scheme on <html>, or on any element, by adding data-theme. */
+  [data-theme="light"] {
+    color-scheme: light;
+  }
+  [data-theme="dark"] {
+    color-scheme: dark;
+  }
+}
