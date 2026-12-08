@@ -56,7 +56,7 @@
     --noon-semanticColor-text-subtle: light-dark(var(--noon-color-iron-600), var(--noon-color-iron-300));
     --noon-semanticColor-text-default: light-dark(var(--noon-color-iron-900), var(--noon-color-iron-300));
     --noon-semanticColor-text-inverse: light-dark(var(--noon-color-iron-0), var(--noon-color-iron-900));
-    --noon-semanticColor-text-success: var(--noon-color-succulent-600);
+    --noon-semanticColor-text-success: light-dark(var(--noon-color-succulent-800), var(--noon-color-succulent-600));
     --noon-semanticColor-text-danger: light-dark(var(--noon-color-magma-800), var(--noon-color-magma-600));
     --noon-semanticColor-textButton-emphasis: light-dark(var(--noon-color-indigo-500), var(--noon-color-indigo-300));
     --noon-semanticColor-textButton-inverse: var(--noon-color-iron-0);

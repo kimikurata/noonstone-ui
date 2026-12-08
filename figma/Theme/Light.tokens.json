@@ -103,17 +103,17 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.2,
-            0.7607843137254902,
-            0.5529411764705883
+            0.10196078431372549,
+            0.47843137254901963,
+            0.3058823529411765
           ],
           "alpha": 1,
-          "hex": "#33c28d"
+          "hex": "#1a7a4e"
         },
         "$extensions": {
           "com.figma.aliasData": {
             "targetVariableSetName": "Primitives",
-            "targetVariableName": "color/succulent/600"
+            "targetVariableName": "color/succulent/800"
           }
         }
       },
