@@ -1,0 +1,299 @@
+{
+  "semanticColor": {
+    "bg": {
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/iron/0"
+          }
+        }
+      }
+    },
+    "text": {
+      "emphasis": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470588235294,
+            0.25098039215686274,
+            0.8392156862745098
+          ],
+          "alpha": 1,
+          "hex": "#3640d6"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/indigo/700"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3568627450980392,
+            0.3764705882352941,
+            0.4196078431372549
+          ],
+          "alpha": 1,
+          "hex": "#5b606b"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/iron/600"
+          }
+        }
+      },
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.08627450980392157,
+            0.09411764705882353,
+            0.11372549019607843
+          ],
+          "alpha": 1,
+          "hex": "#16181d"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/iron/900"
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/iron/0"
+          }
+        }
+      },
+      "success": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2,
+            0.7607843137254902,
+            0.5529411764705883
+          ],
+          "alpha": 1,
+          "hex": "#33c28d"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/succulent/600"
+          }
+        }
+      },
+      "danger": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6392156862745098,
+            0.17254901960784313,
+            0.17254901960784313
+          ],
+          "alpha": 1,
+          "hex": "#a32c2c"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/magma/800"
+          }
+        }
+      }
+    },
+    "textButton": {
+      "emphasis": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2901960784313726,
+            0.33725490196078434,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#4a56ff"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/indigo/500"
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/iron/0"
+          }
+        }
+      }
+    },
+    "interactiveBg": {
+      "emphasis": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2901960784313726,
+            0.33725490196078434,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#4a56ff"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/indigo/500"
+          }
+        }
+      },
+      "emphasisHover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470588235294,
+            0.25098039215686274,
+            0.8392156862745098
+          ],
+          "alpha": 1,
+          "hex": "#3640d6"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/indigo/700"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.788235294117647,
+            0.8196078431372549,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#c9d1ff"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/indigo/200"
+          }
+        }
+      },
+      "subtleHover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9019607843137255,
+            0.9098039215686274,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#e6e8ff"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/indigo/100"
+          }
+        }
+      }
+    },
+    "interactiveBorderButton": {
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2901960784313726,
+            0.33725490196078434,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#4a56ff"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/indigo/500"
+          }
+        }
+      }
+    },
+    "focusRing": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2901960784313726,
+          0.33725490196078434,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#4a56ff"
+      },
+      "$extensions": {
+        "com.figma.aliasData": {
+          "targetVariableSetName": "Primitives",
+          "targetVariableName": "color/indigo/500"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "semanticTypography": {
+    "heading1": {
+      "fontFamily": {
+        "$type": "fontFamily",
+        "$value": "Inter",
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/family/sans"
+          }
+        }
+      },
+      "fontSize": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/size/700"
+          }
+        }
+      },
+      "fontWeight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/weight/regular"
+          }
+        }
+      },
+      "lineHeight": {
+        "$type": "number",
+        "$value": 1.2,
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/lineHeight/tight"
+          }
+        }
+      }
+    },
+    "heading1Bold": {
+      "fontFamily": {
+        "$type": "fontFamily",
+        "$value": "Inter",
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/family/sans"
+          }
+        }
+      },
+      "fontSize": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/size/700"
+          }
+        }
+      },
+      "fontWeight": {
+        "$type": "number",
+        "$value": 700,
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/weight/bold"
+          }
+        }
+      },
+      "lineHeight": {
+        "$type": "number",
+        "$value": 1.2,
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/lineHeight/tight"
+          }
+        }
+      }
+    },
+    "body": {
+      "fontFamily": {
+        "$type": "fontFamily",
+        "$value": "Inter",
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/family/sans"
+          }
+        }
+      },
+      "fontSize": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/size/300"
+          }
+        }
+      },
+      "fontWeight": {
+        "$type": "number",
+        "$value": 400,
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/weight/regular"
+          }
+        }
+      },
+      "lineHeight": {
+        "$type": "number",
+        "$value": 1.5,
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/lineHeight/normal"
+          }
+        }
+      }
+    },
+    "label": {
+      "fontFamily": {
+        "$type": "fontFamily",
+        "$value": "Inter",
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/family/sans"
+          }
+        }
+      },
+      "fontSize": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/size/300"
+          }
+        }
+      },
+      "fontWeight": {
+        "$type": "number",
+        "$value": 500,
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/weight/medium"
+          }
+        }
+      },
+      "lineHeight": {
+        "$type": "number",
+        "$value": 1,
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "font/lineHeight/none"
+          }
+        }
+      }
+    }
+  },
+  "semanticSpace": {
+    "container": {
+      "micro": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "space/xxs"
+          }
+        }
+      },
+      "dense": {
+        "$type": "dimension",
+        "$value": {
+          "value": 4,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "space/xs"
+          }
+        }
+      },
+      "default": {
+        "$type": "dimension",
+        "$value": {
+          "value": 8,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "space/sm"
+          }
+        }
+      },
+      "spacious": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "space/md"
+          }
+        }
+      }
+    },
+    "pagePadding": {
+      "default": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "space/xxl"
+          }
+        }
+      }
+    }
+  },
+  "semanticGap": {
+    "micro": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.aliasData": {
+          "targetVariableSetName": "Primitives",
+          "targetVariableName": "space/xxs"
+        }
+      }
+    },
+    "dense": {
+      "$type": "dimension",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.aliasData": {
+          "targetVariableSetName": "Primitives",
+          "targetVariableName": "space/sm"
+        }
+      }
+    },
+    "default": {
+      "$type": "dimension",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.aliasData": {
+          "targetVariableSetName": "Primitives",
+          "targetVariableName": "space/md"
+        }
+      }
+    },
+    "spacious": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma.aliasData": {
+          "targetVariableSetName": "Primitives",
+          "targetVariableName": "space/lg"
+        }
+      }
+    }
+  }
+}
