@@ -1,0 +1,45 @@
+{
+  "semanticTypography": {
+    "heading1": {
+      "fontFamily": { "$type": "fontFamily", "$value": "{font.family.sans}" },
+      "fontSize": { "$type": "dimension", "$value": "{font.size.700}" },
+      "fontWeight": { "$type": "fontWeight", "$value": "{font.weight.regular}" },
+      "lineHeight": { "$type": "number", "$value": "{font.lineHeight.tight}" }
+    },
+    "heading1Bold": {
+      "fontFamily": { "$type": "fontFamily", "$value": "{font.family.sans}" },
+      "fontSize": { "$type": "dimension", "$value": "{font.size.700}" },
+      "fontWeight": { "$type": "fontWeight", "$value": "{font.weight.bold}" },
+      "lineHeight": { "$type": "number", "$value": "{font.lineHeight.tight}" }
+    },
+    "body": {
+      "fontFamily": { "$type": "fontFamily", "$value": "{font.family.sans}" },
+      "fontSize": { "$type": "dimension", "$value": "{font.size.300}" },
+      "fontWeight": { "$type": "fontWeight", "$value": "{font.weight.regular}" },
+      "lineHeight": { "$type": "number", "$value": "{font.lineHeight.normal}" }
+    },
+    "label": {
+      "fontFamily": { "$type": "fontFamily", "$value": "{font.family.sans}" },
+      "fontSize": { "$type": "dimension", "$value": "{font.size.300}" },
+      "fontWeight": { "$type": "fontWeight", "$value": "{font.weight.medium}" },
+      "lineHeight": { "$type": "number", "$value": "{font.lineHeight.none}" }
+    }
+  },
+  "semanticSpace": {
+    "container": {
+      "micro": { "$type": "dimension", "$value": "{space.xxs}" },
+      "dense": { "$type": "dimension", "$value": "{space.xs}" },
+      "default": { "$type": "dimension", "$value": "{space.sm}" },
+      "spacious": { "$type": "dimension", "$value": "{space.md}" }
+    },
+    "pagePadding": {
+      "default": { "$type": "dimension", "$value": "{space.xxl}" }
+    }
+  },
+  "semanticGap": {
+    "micro": { "$type": "dimension", "$value": "{space.xxs}" },
+    "dense": { "$type": "dimension", "$value": "{space.sm}" },
+    "default": { "$type": "dimension", "$value": "{space.md}" },
+    "spacious": { "$type": "dimension", "$value": "{space.lg}" }
+  }
+}

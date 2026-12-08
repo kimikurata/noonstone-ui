@@ -1,5 +1,14 @@
 {
   "color": {
+    "magma": { 
+      "0": { "$type": "color", "$value": "#fadada" },
+      "100": { "$type": "color", "$value": "#f5baba" },
+      "300": { "$type": "color", "$value": "#f08080" },
+      "500": { "$type": "color", "$value": "#e05a5a" },
+      "600": { "$type": "color", "$value": "#d64545" },
+      "800": { "$type": "color", "$value": "#a32c2c" },
+      "900": { "$type": "color", "$value": "#7a1f1f" }
+    },
     "succulent": {
       "0": { "$type": "color", "$value": "#ffffff" },
       "100": { "$type": "color", "$value": "#e6f9f0" },
