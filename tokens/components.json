@@ -1,0 +1,28 @@
+{
+  "button": {
+    "paddingX": { "$type": "dimension", "$value": "{semanticSpace.container.spacious}" },
+    "paddingY": { "$type": "dimension", "$value": "{semanticSpace.container.default}" },
+    "gap": { "$type": "dimension", "$value": "{semanticGap.default}" },
+    "radius": { "$type": "dimension", "$value": "{radius.sm}" },
+    "fontFamily": { "$type": "fontFamily", "$value": "{semanticTypography.label.fontFamily}" },
+    "fontSize": { "$type": "dimension", "$value": "{semanticTypography.label.fontSize}" },
+    "fontWeight": { "$type": "fontWeight", "$value": "{semanticTypography.label.fontWeight}" },
+    "lineHeight": { "$type": "number", "$value": "{semanticTypography.label.lineHeight}" },
+    "emphasis": {
+      "bg": { "$type": "color", "$value": "{semanticColor.interactiveBg.emphasis}" },
+      "bgHover": { "$type": "color", "$value": "{semanticColor.interactiveBg.emphasisHover}" },
+      "text": { "$type": "color", "$value": "{semanticColor.textButton.inverse}" }
+    },
+    "subtle": {
+      "bg": { "$type": "color", "$value": "transparent" },
+      "bgHover": { "$type": "color", "$value": "{semanticColor.interactiveBg.subtleHover}" },
+      "text": { "$type": "color", "$value": "{semanticColor.textButton.emphasis}" },
+      "border": { "$type": "color", "$value": "{semanticColor.interactiveBorderButton.default}" }
+    },
+    "neutral": {
+      "bg": { "$type": "color", "$value": "transparent" },
+      "bgHover": { "$type": "color", "$value": "{semanticColor.interactiveBg.subtleHover}" },
+      "text": { "$type": "color", "$value": "{semanticColor.textButton.emphasis}" }
+    }
+  }
+}
