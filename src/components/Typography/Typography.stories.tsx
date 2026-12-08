@@ -22,3 +22,20 @@ export const Colors = meta.story({
     </>
   ),
 });
+
+export const LabelColors = meta.story({
+  name: "Label / All colors",
+  args: { variant: "label" },
+  render: (args) => (
+    <div style={{ display: "flex", flexDirection: "column", gap: 8, alignItems: "flex-start" }}>
+      <Typography {...args} color="default">Default</Typography>
+      <Typography {...args} color="subtle">Subtle</Typography>
+      <Typography {...args} color="emphasis">Emphasis</Typography>
+      <Typography {...args} color="success">Success</Typography>
+      {/* Inverse text is meant for dark surfaces; text-default is its opposite in both modes. */}
+      <div style={{ background: "var(--noon-semanticColor-text-default)", padding: "4px 8px" }}>
+        <Typography {...args} color="inverse">Inverse</Typography>
+      </div>
+    </div>
+  ),
+});

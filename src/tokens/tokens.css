@@ -94,7 +94,7 @@
     --noon-button-paddingX: var(--noon-semanticSpace-container-spacious);
     --noon-button-paddingY: var(--noon-semanticSpace-container-default);
     --noon-button-gap: var(--noon-semanticGap-default);
-    --noon-button-radius: var(--noon-radius-sm);
+    --noon-button-radius: var(--noon-radius-rounded);
     --noon-button-fontFamily: var(--noon-semanticTypography-label-fontFamily);
     --noon-button-fontSize: var(--noon-semanticTypography-label-fontSize);
     --noon-button-fontWeight: var(--noon-semanticTypography-label-fontWeight);

@@ -3,7 +3,7 @@
     "paddingX": { "$type": "dimension", "$value": "{semanticSpace.container.spacious}" },
     "paddingY": { "$type": "dimension", "$value": "{semanticSpace.container.default}" },
     "gap": { "$type": "dimension", "$value": "{semanticGap.default}" },
-    "radius": { "$type": "dimension", "$value": "{radius.sm}" },
+    "radius": { "$type": "dimension", "$value": "{radius.rounded}" },
     "fontFamily": { "$type": "fontFamily", "$value": "{semanticTypography.label.fontFamily}" },
     "fontSize": { "$type": "dimension", "$value": "{semanticTypography.label.fontSize}" },
     "fontWeight": { "$type": "fontWeight", "$value": "{semanticTypography.label.fontWeight}" },
