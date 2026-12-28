@@ -117,6 +117,25 @@
           }
         }
       },
+      "warning": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8784313725490196,
+            0.6392156862745098,
+            0
+          ],
+          "alpha": 1,
+          "hex": "#e0a300"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/amber/600"
+          }
+        }
+      },
       "danger": {
         "$type": "color",
         "$value": {
@@ -143,17 +162,17 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.6039215686274509,
-            0.6313725490196078,
+            1,
+            1,
             1
           ],
           "alpha": 1,
-          "hex": "#9aa1ff"
+          "hex": "#ffffff"
         },
         "$extensions": {
           "com.figma.aliasData": {
             "targetVariableSetName": "Primitives",
-            "targetVariableName": "color/indigo/300"
+            "targetVariableName": "color/iron/0"
           }
         }
       },

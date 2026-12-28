@@ -117,6 +117,25 @@
           }
         }
       },
+      "warning": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5411764705882353,
+            0.3411764705882353,
+            0
+          ],
+          "alpha": 1,
+          "hex": "#8a5700"
+        },
+        "$extensions": {
+          "com.figma.aliasData": {
+            "targetVariableSetName": "Primitives",
+            "targetVariableName": "color/amber/800"
+          }
+        }
+      },
       "danger": {
         "$type": "color",
         "$value": {

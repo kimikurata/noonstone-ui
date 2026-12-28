@@ -34,6 +34,10 @@
       "700": { "$type": "color", "$value": "#3640d6" },
       "800": { "$type": "color", "$value": "#2a3196" },
       "900": { "$type": "color", "$value": "#1f2470" }
+    },
+    "amber": {
+      "600": { "$type": "color", "$value": "#e0a300" },
+      "800": { "$type": "color", "$value": "#8a5700" }
     }
   },
   "space": {

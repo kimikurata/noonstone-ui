@@ -23,6 +23,21 @@ export const Colors = meta.story({
   ),
 });
 
+export const Inverse = meta.story({
+  args: { color: "inverse" },
+  render: (args) => (
+    <div
+      style={{
+        background: "var(--noon-semanticColor-interactiveBg-emphasis)",
+        padding: "var(--noon-semanticSpace-container-spacious)",
+        borderRadius: "var(--noon-radius-sm)",
+      }}
+    >
+      <Typography {...args} />
+    </div>
+  ),
+});
+
 export const LabelColors = meta.story({
   name: "Label / All colors",
   args: { variant: "label" },
