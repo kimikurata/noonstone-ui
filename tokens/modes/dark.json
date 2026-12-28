@@ -9,14 +9,15 @@
       "default": { "$type": "color", "$value": "{color.iron.300}" },
       "inverse": { "$type": "color", "$value": "{color.iron.900}" },
       "success": { "$type": "color", "$value": "{color.succulent.600}" },
+      "warning": { "$type": "color", "$value": "{color.amber.600}" },
       "danger": { "$type": "color", "$value": "{color.magma.600}" }
     },
     "textButton": {
-      "emphasis": { "$type": "color", "$value": "{color.indigo.300}" },
+      "emphasis": { "$type": "color", "$value": "{color.iron.0}" },
       "inverse": { "$type": "color", "$value": "{color.iron.0}" }
     },
     "interactiveBg": {
-      "emphasis": { "$type": "color", "$value": "{color.indigo.500}" },
+      "emphasis": { "$type": "color", "$value": "{color.indigo.0}" },
       "emphasisHover": { "$type": "color", "$value": "{color.indigo.700}" },
       "subtle": { "$type": "color", "$value": "{color.indigo.900}" },
       "subtleHover": { "$type": "color", "$value": "{color.indigo.800}" }

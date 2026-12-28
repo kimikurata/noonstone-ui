@@ -29,6 +29,8 @@
     --noon-color-indigo-700: #3640d6;
     --noon-color-indigo-800: #2a3196;
     --noon-color-indigo-900: #1f2470;
+    --noon-color-amber-600: #e0a300;
+    --noon-color-amber-800: #8a5700;
     --noon-space-xxs: 2px;
     --noon-space-xs: 4px;
     --noon-space-sm: 8px;
@@ -56,9 +58,10 @@
     --noon-semanticColor-text-subtle: light-dark(var(--noon-color-iron-600), var(--noon-color-iron-300));
     --noon-semanticColor-text-default: light-dark(var(--noon-color-iron-900), var(--noon-color-iron-300));
     --noon-semanticColor-text-inverse: light-dark(var(--noon-color-iron-0), var(--noon-color-iron-900));
-    --noon-semanticColor-text-success: var(--noon-color-succulent-600);
+    --noon-semanticColor-text-success: light-dark(var(--noon-color-succulent-800), var(--noon-color-succulent-600));
+    --noon-semanticColor-text-warning: light-dark(var(--noon-color-amber-800), var(--noon-color-amber-600));
     --noon-semanticColor-text-danger: light-dark(var(--noon-color-magma-800), var(--noon-color-magma-600));
-    --noon-semanticColor-textButton-emphasis: light-dark(var(--noon-color-indigo-500), var(--noon-color-indigo-300));
+    --noon-semanticColor-textButton-emphasis: light-dark(var(--noon-color-indigo-500), var(--noon-color-iron-0));
     --noon-semanticColor-textButton-inverse: var(--noon-color-iron-0);
     --noon-semanticColor-interactiveBg-emphasis: var(--noon-color-indigo-500);
     --noon-semanticColor-interactiveBg-emphasisHover: var(--noon-color-indigo-700);
@@ -94,7 +97,7 @@
     --noon-button-paddingX: var(--noon-semanticSpace-container-spacious);
     --noon-button-paddingY: var(--noon-semanticSpace-container-default);
     --noon-button-gap: var(--noon-semanticGap-default);
-    --noon-button-radius: var(--noon-radius-sm);
+    --noon-button-radius: var(--noon-radius-rounded);
     --noon-button-fontFamily: var(--noon-semanticTypography-label-fontFamily);
     --noon-button-fontSize: var(--noon-semanticTypography-label-fontSize);
     --noon-button-fontWeight: var(--noon-semanticTypography-label-fontWeight);
