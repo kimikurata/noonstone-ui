@@ -2,9 +2,24 @@
   "name": "noonstone-ui",
   "version": "0.3.0",
   "description": "A small tokenized React UI library",
+  "license": "MIT",
+  "author": "Your Name",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kimikurata/noonstone-ui.git"
+  },
+  "homepage": "https://kimikurata.github.io/noonstone-ui/",
+  "keywords": [
+    "react",
+    "ui",
+    "design-system",
+    "design-tokens",
+    "components"
+  ],
   "type": "module",
   "files": [
-    "dist"
+    "dist",
+    "CHANGELOG.md"
   ],
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
