@@ -3,7 +3,7 @@
   "version": "0.3.0",
   "description": "A small tokenized React UI library",
   "license": "MIT",
-  "author": "Your Name",
+  "author": "kimikurata",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/kimikurata/noonstone-ui.git"
@@ -39,8 +39,9 @@
     "dev": "npm run tokens && vite",
     "build": "npm run tokens && vite build && tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
+    "storybook": "npm run tokens && storybook dev -p 6006",
+    "build-storybook": "npm run tokens && storybook build",
+    "prepublishOnly": "npm run build",
     "changeset": "changeset"
   },
   "peerDependencies": {

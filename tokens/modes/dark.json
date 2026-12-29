@@ -17,7 +17,7 @@
       "inverse": { "$type": "color", "$value": "{color.iron.0}" }
     },
     "interactiveBg": {
-      "emphasis": { "$type": "color", "$value": "{color.indigo.0}" },
+      "emphasis": { "$type": "color", "$value": "{color.indigo.500}" },
       "emphasisHover": { "$type": "color", "$value": "{color.indigo.700}" },
       "subtle": { "$type": "color", "$value": "{color.indigo.900}" },
       "subtleHover": { "$type": "color", "$value": "{color.indigo.800}" }
