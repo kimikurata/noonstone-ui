@@ -2,7 +2,7 @@
 
 A small React UI library built on design tokens, with light and dark mode.
 
-**Components and docs:** https://kimikurata.github.io/noonstone-ui/
+**Components and docs:** https://storybook.marikurata.com/
 
 ## Install
 
