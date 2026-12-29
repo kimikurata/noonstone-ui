@@ -35,7 +35,7 @@ Import `noonstone-ui/styles.css` once, at the top of your app.
 The colors follow the person's system setting. To force a theme, set `data-theme` on `<html>` or on any section:
 
 ```html
-<html data-theme="dark">
+<html data-theme="light"></html>
 ```
 
 ## Design tokens
@@ -45,7 +45,7 @@ Use `token()` to read a design token in your own styles. Your editor autocomplet
 ```tsx
 import { token } from "noonstone-ui";
 
-<p style={{ color: token("semanticColor.text.subtle") }}>Supporting text</p>
+<p style={{ color: token("semanticColor.text.subtle") }}>Supporting text</p>;
 ```
 
 ## Changelog
