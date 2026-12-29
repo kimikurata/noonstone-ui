@@ -1,5 +1,11 @@
 # noonstone-ui
 
+## 0.3.1
+
+### Patch Changes
+
+- 4680100: EADME: explain how to force light mode.
+
 ## 0.3.0
 
 ### Minor Changes
